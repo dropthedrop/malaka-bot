@@ -1,0 +1,1 @@
+web: python malaka_bot_stable.py
